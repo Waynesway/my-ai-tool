@@ -43,7 +43,7 @@ export default async function handler(req, res) {
         { role: "system", content: systemPrompt },
         { role: "user", content: userPrompt }
       ],
-      model: "gpt-3.5-turbo", // 或者 deepseek-chat
+      model: "gemini-2.5-pro-nothinking", // 或者 deepseek-chat
       temperature: 0.7,
     });
 
@@ -54,4 +54,5 @@ export default async function handler(req, res) {
     console.error(error);
     return res.status(500).json({ error: 'Error generating keywords' });
   }
+
 }
